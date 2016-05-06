@@ -1,1 +1,1 @@
-# Wiring Diagram:
+## Wiring Diagram:
