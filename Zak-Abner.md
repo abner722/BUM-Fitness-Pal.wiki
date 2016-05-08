@@ -1,2 +1,2 @@
 ###Contributions:
-I contributed the RN-52 Bluetooth Audio Module
+I contributed the RN-52 Bluetooth Audio Module as well as the speakers for the musical component of our project. My audio chip works in direct correlation with Dalton's muscle sensor, which only allows the music to play as long as the the user is some how exercising. I also helped with system integration, wiring, and testing of the unit along with my contributions to this wiki/report.
