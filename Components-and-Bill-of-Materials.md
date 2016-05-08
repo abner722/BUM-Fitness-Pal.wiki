@@ -9,13 +9,13 @@
 * Inland Mega Microcontroller
 
 ##Bill of Materials:
-*Inland Mega: $9.99
-*LCD screen: $10.95
-*Muscle sensor: $37.95
-*EMG Electrodes 6pk: $4.95
-*Accelerometer: $7.95
-*RN-52 Bluetooth Module: $44.95
-*Pulse Sensor: $24.95
+* Inland Mega: $9.99
+* LCD screen: $10.95
+* Muscle sensor: $37.95
+* EMG Electrodes 6pk: $4.95
+* Accelerometer: $7.95
+* RN-52 Bluetooth Module: $44.95
+* Pulse Sensor: $24.95
 
 Total: ~$142.00
 
