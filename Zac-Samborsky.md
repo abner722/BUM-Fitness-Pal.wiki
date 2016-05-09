@@ -4,6 +4,8 @@ My chip contribution of the project was the heart rate sensor. The sensor itself
 
 My other contribution was the circuit diagram. The only parts that could not be found on fritzing was the pulse sensor, the muscle sensor and the Rn-52 bluetooth module. I did indicate with the muscle sensor and the pulse sensor that the chips used were just shown as examples. My other contributions include helping write up the report for the github site involving my sensor code, references, and adding what my part does.
 
+Links, to what I worked on are down below, and they lead to other parts of the repository.
+
 https://github.com/abner722/BUM-Fitness-Pal/wiki/Library#heartbeat-sensor-source-code
 
 https://github.com/abner722/BUM-Fitness-Pal/wiki/Wiring-Diagram#wiring-diagram
