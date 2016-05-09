@@ -6,3 +6,5 @@ My other contribution was the circuit diagram. The only parts that could not be 
 
 https://github.com/abner722/BUM-Fitness-Pal/wiki/Library#heartbeat-sensor-source-code
 
+https://github.com/abner722/BUM-Fitness-Pal/wiki/Wiring-Diagram#wiring-diagram
+
